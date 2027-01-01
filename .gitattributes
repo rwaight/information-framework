@@ -1,0 +1,10 @@
+# Normalize text files to LF line endings across platforms.
+* text=auto eol=lf
+
+# Apply explicit text handling to documentation files.
+*.txt text eol=lf
+*.md text eol=lf diff=markdown
+
+# Normalize repository configuration files.
+*.gitattributes text eol=lf
+.gitignore text eol=lf
