@@ -43,4 +43,10 @@ Suggestions, corrections, and relevant upstream references are welcome. See [CON
 
 Original framework documentation and methodology in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Any future original templates are intended to use the same license. Third-party resources retain their own terms; software, if introduced, will have an explicitly identified software license.
 
+Copyright © 2026 Information Framework contributors.
+
+When attributing the framework, please include its name and a link to the [original repository](https://github.com/rwaight/information-framework).
+
+---
+
 **Progress over perfection.**
